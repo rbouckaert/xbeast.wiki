@@ -8,7 +8,7 @@ In BEAST 2 there is the Input class, but in BEAST 1 this information is mostly s
 * Has a constructor with <code>@Param</code> annotations.
 * Has getters and setters for each entry annotated with a <code>@Param</code> annotations. 
 
-This mostly affects BEAST 1 objects, but is quite straight-forward. BEAST 2 code is also affected in having to change some method names to prevent clashes with BEAST 1, as well as imports (see [converting BEAST 2 to X-BEAST](https://github.com/rbouckaert/xbeast/wiki/Converting-BEAST-2-to-X-BEAST)
+This mostly affects BEAST 1 objects, but is quite straight-forward. BEAST 2 code is also affected in having to change some method names to prevent clashes with BEAST 1, as well as imports (see [converting BEAST 2 to X-BEAST](https://github.com/rbouckaert/xbeast/wiki/Converting-BEAST-2-to-X-BEAST))
 
 Some issues I ran into with BEAST 1 objects that require a little bit extra work:
 * Not every object remembers its c'tor arguments, e.g. Tree and its starting tree. For those, an extra member is required to track the c'tors arguments.
