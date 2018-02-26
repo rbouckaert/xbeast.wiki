@@ -4,9 +4,9 @@ X-BEAST (cross-beast) is an attempt to make code between BEAST 1 & 2 work togeth
 
 Make BEAST 1 & 2 objects serialiasable in/from the same format of XML and JSON. To this end, objects must be able to tell what the relevant 'input's are that needs serialising as well as being able to be constructed from a file.
 In BEAST 2 there is the Input class, but in BEAST 1 this information is mostly stored in XML parsers, typically one for each object. X-BEAST can serialise any object that
-* Implements <code>BEASTInterface</code> (e.g.m by extending <code><code>BEASTObject</code>).
-* Has a constructor with <code>@Param</code> annotations.
-* Has getters and setters for each entry annotated with a <code>@Param</code> annotations. 
+* Has a constructor with <code>@Param</code> annotations or <code>@Description</code> annotation to identify it as something that can be serialised.
+* Has getters and (potentially) setters for each entry annotated with a <code>@Param</code> annotations. 
+
 
 This mostly affects BEAST 1 objects, but is quite straight-forward. BEAST 2 code is also affected in having to change some method names to prevent clashes with BEAST 1, as well as imports (see [converting BEAST 2 to X-BEAST](https://github.com/rbouckaert/xbeast/wiki/Converting-BEAST-2-to-X-BEAST))
 
